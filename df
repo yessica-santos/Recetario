@@ -1,0 +1,50 @@
+[33mcommit 2a1a69616554f74e7cf3a6ed3eaff171df453bbf[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Janice Ovando <janiceovando.dev@gmail.com>
+Date:   Fri May 1 00:40:31 2026 -0600
+
+    Se agrego la receta de Janice
+
+[33mcommit e79a3d63421162cbb827c13f34cb8dd30e84a9c8[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: 4361007 641f2dc
+Author: pamela-arriaga <pamelav.arriaga@gmail.com>
+Date:   Thu Apr 30 18:59:07 2026 -0600
+
+    Merge pull request #4 from Xeomus:pamelaPrueba
+    
+    Cambio imagen
+
+[33mcommit 641f2dcf9cbb1d10760aa4f17cb8df3279942189[m
+Author: Pamela Arriaga <paampo21@gmail.com>
+Date:   Thu Apr 30 18:56:30 2026 -0600
+
+    Cambio imagen
+
+[33mcommit 436100716b6a1378007602d679821a0a3938ce49[m
+Author: Pamela Arriaga <paampo21@gmail.com>
+Date:   Thu Apr 30 18:21:04 2026 -0600
+
+    Se subió la receta de America y Yessica
+
+[33mcommit 4a66273a9713e2d6ef55da5ee44d6d7de393b296[m
+Author: Pamela Arriaga <paampo21@gmail.com>
+Date:   Thu Apr 30 17:53:57 2026 -0600
+
+    Se agrego receta de Carlos
+
+[33mcommit 5098cd87edca926c998ca4fdd5350a0ec9c89c32[m
+Author: Xeomus <a180313@une.edu.mx>
+Date:   Thu Apr 30 17:34:31 2026 -0600
+
+    add recipe from my classmates
+
+[33mcommit b1677da12fe72bb1857570f4af4614dbf295493a[m
+Author: Xeomus <a180313@une.edu.mx>
+Date:   Thu Apr 30 16:33:53 2026 -0600
+
+    add my recipe and the main style for the page
+
+[33mcommit 374e895d10d76699b26326bd5eb6fbd882eac351[m
+Author: Xeomus <a180313@une.edu.mx>
+Date:   Thu Apr 30 15:46:22 2026 -0600
+
+    first commit
