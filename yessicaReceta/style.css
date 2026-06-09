@@ -7,14 +7,14 @@
 
 body {
     background-color: #fff8f0;
-    color: #3a2a1a;
+    color: #C2448B;
 }
 
 /* HEADER */
 .header {
     background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
         url("espagueti.jpg") center/cover no-repeat;
-    color: rgb(240, 124, 163);
+    color: rgb(246, 219, 234);
     text-align: center;
     padding: 60px 20px;
     position: relative;
@@ -22,6 +22,7 @@ body {
 
 .header h1 {
     font-size: 40px;
+    color: rgb(246, 219, 234);
 }
 
 .autor {
@@ -29,13 +30,14 @@ body {
     font-size: 18px;
 }
 
+/* BOTON DE REGRESO */
 .back {
     position: absolute;
     top: 20px;
     left: 20px;
     text-decoration: none;
     color: white;
-    background-color: rgb(213, 29, 103);
+    background-color: rgb(189, 117, 146);
     padding: 8px 15px;
     border-radius: 20px;
 }
@@ -49,6 +51,11 @@ body {
 /* IMAGE */
 .image-section {
     text-align: center;
+    clip-path: circle(50% at 50% 50%);
+    img:hover {
+        transform: scale(1.05);
+        transition: transform 0.3s ease;
+    }
 }
 
 .image-section img {
@@ -78,7 +85,7 @@ body {
 
 .card h2 {
     font-size: 18px;
-    color: rgb(240, 124, 163);
+    color: rgb(226, 166, 200);
 }
 
 /* CONTENT */
@@ -90,7 +97,8 @@ body {
 
 .ingredients,
 .steps {
-    background-color: rgb(213, 29, 103);
+    background-color: #c2448b;
+    box-shadow: 20px 20px 60px #e2a6c8, -20px -20px 60px #e2a6c8;
     padding: 25px;
     border-radius: 15px;
 }
@@ -98,7 +106,7 @@ body {
 .ingredients h2,
 .steps h2 {
     margin-bottom: 15px;
-    color: rgb(240, 124, 163);
+    color: rgb(246, 219, 234);
 }
 
 .ingredients ul li,
@@ -112,7 +120,7 @@ body {
 footer {
     text-align: center;
     padding: 20px;
-    background-color: #3a2a1a;
+    background-color: #c2448b;
     color: white;
     margin-top: 40px;
 }
